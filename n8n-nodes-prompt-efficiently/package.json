@@ -4,14 +4,36 @@
   "description": "n8n node for Prompt Efficiently: rough usage estimates for AI prompts and a shorter rewrite. Not affiliated with the AI products it covers.",
   "license": "MIT",
   "homepage": "https://promptefficiently.com",
-  "keywords": ["n8n-community-node-package", "prompt", "ai", "usage", "estimate"],
-  "author": { "name": "Prompt Efficiently", "email": "promptefficiently@gmail.com" },
-  "repository": { "type": "git", "url": "git+https://github.com/promptefficiently/n8n-nodes-prompt-efficiently.git" },
+  "keywords": [
+    "n8n-community-node-package",
+    "prompt",
+    "ai",
+    "usage",
+    "estimate"
+  ],
+  "author": {
+    "name": "Prompt Efficiently",
+    "email": "promptefficiently@gmail.com"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/promptefficiently/pe-integrations.git",
+    "directory": "n8n-nodes-prompt-efficiently"
+  },
   "main": "index.js",
-  "files": ["dist", "lib", "LICENSE", "README.md"],
+  "files": [
+    "dist",
+    "lib",
+    "LICENSE",
+    "README.md"
+  ],
   "n8n": {
     "n8nNodesApiVersion": 1,
-    "credentials": ["dist/credentials/PromptEfficientlyApi.credentials.js"],
-    "nodes": ["dist/nodes/PromptEfficiently/PromptEfficiently.node.js"]
+    "credentials": [
+      "dist/credentials/PromptEfficientlyApi.credentials.js"
+    ],
+    "nodes": [
+      "dist/nodes/PromptEfficiently/PromptEfficiently.node.js"
+    ]
   }
 }

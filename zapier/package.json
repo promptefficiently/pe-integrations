@@ -1,0 +1,17 @@
+{
+  "name": "prompt-efficiently-zapier",
+  "version": "0.1.0",
+  "description": "Zapier integration for Prompt Efficiently: rough AI usage estimates and shorter prompt rewrites.",
+  "license": "MIT",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test/app.test.js"
+  },
+  "dependencies": {
+    "zapier-platform-core": "^19.3.0"
+  },
+  "private": true,
+  "devDependencies": {
+    "nock": "^15.0.6"
+  }
+}

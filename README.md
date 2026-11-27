@@ -4,6 +4,7 @@ Free, MIT-licensed connectors for [Prompt Efficiently](https://promptefficiently
 
 - `n8n-nodes-prompt-efficiently/`: n8n community node (Estimate Prompt, Rewrite Prompt, Send Sign-in Code).
 - `langflow/`: single-file Langflow components (Estimate, Rewrite, Send Sign-in Code).
+- `zapier/`: Zapier app (Estimate Prompt, Rewrite Prompt).
 
 You need a free Prompt Efficiently account (sign-in is an email code, no password). Free accounts get 5 estimates and 5 rewrites a day. Pro is billed on promptefficiently.com.
 

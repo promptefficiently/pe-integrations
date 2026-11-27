@@ -11,7 +11,7 @@ def fake(path, token=None, data=None, timeout=25):
         used.append(1)
         return (200, {"pro": False, "remaining": 5 - len(used)})
     if path == "/api/rewrite":
-        return (200, {"rewritten": "shorter"})
+        return (200, {"rewrite": "shorter", "unchanged": False})
     if path == "/api/send-code":
         return (200, {"ok": True})
     return (404, {})
@@ -26,7 +26,7 @@ est2.set_attributes({"prompt": "what is rag?", "platform": "higgsfield", "size":
 assert "messages" in est2.run_estimate().data["estimate"]
 rw = m.PromptEfficientlyRewrite()
 rw.set_attributes({"prompt": "please kindly write a function", "mode": "shorter", "consent": True, "email": "a@b.com", "signin_code": ""})
-assert rw.run_rewrite().data["rewritten"] == "shorter"
+assert rw.run_rewrite().data["rewrite"] == "shorter"
 rw.set_attributes({"consent": False})
 try:
     rw.run_rewrite(); raise SystemExit("consent not enforced")
